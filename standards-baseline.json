@@ -574,6 +574,18 @@
       "name": "draft-ietf-httpbis-resumable-upload-16",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-panero-httpbis-user-signals",
+      "name": "draft-panero-httpbis-user-signals",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-panero-httpbis-user-signals-00",
+      "name": "draft-panero-httpbis-user-signals-00",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -727,5 +739,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-11-23"
+  "last_checked": "2026-11-30"
 }
