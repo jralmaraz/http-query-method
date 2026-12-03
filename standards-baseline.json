@@ -586,6 +586,18 @@
       "name": "draft-panero-httpbis-user-signals-00",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-authors-httpbis-challenge-problem-detail",
+      "name": "draft-authors-httpbis-challenge-problem-detail",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-authors-httpbis-challenge-problem-detail-00",
+      "name": "draft-authors-httpbis-challenge-problem-detail-00",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -739,5 +751,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-11-30"
+  "last_checked": "2026-12-03"
 }
