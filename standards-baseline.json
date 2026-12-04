@@ -598,6 +598,18 @@
       "name": "draft-authors-httpbis-challenge-problem-detail-00",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-mekuria-httpbis-http-mlm-tokens",
+      "name": "draft-mekuria-httpbis-http-mlm-tokens",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-mekuria-httpbis-http-mlm-tokens-00",
+      "name": "draft-mekuria-httpbis-http-mlm-tokens-00",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -751,5 +763,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-04"
 }
