@@ -610,6 +610,30 @@
       "name": "draft-mekuria-httpbis-http-mlm-tokens-00",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-enger-httpbis-http4-wiqc-01",
+      "name": "draft-enger-httpbis-http4-wiqc-01",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-hardt-httpbis-",
+      "name": "draft-hardt-httpbis-",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-hardt-httpbis-signature-",
+      "name": "draft-hardt-httpbis-signature-",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-hardt-httpbis-signature-key-10",
+      "name": "draft-hardt-httpbis-signature-key-10",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -763,5 +787,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-12-04"
+  "last_checked": "2026-12-07"
 }
