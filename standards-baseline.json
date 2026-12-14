@@ -640,6 +640,18 @@
       "name": "draft-borshchahivskyi-httpbis-preview-01",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-goldstein-httpbis-aborted",
+      "name": "draft-goldstein-httpbis-aborted",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-goldstein-httpbis-aborted-00",
+      "name": "draft-goldstein-httpbis-aborted-00",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -793,5 +805,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-12-09"
+  "last_checked": "2026-12-14"
 }
