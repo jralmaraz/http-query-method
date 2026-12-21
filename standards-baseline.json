@@ -664,6 +664,24 @@
       "name": "draft-authors-httpbis-challenge-problem-detail-02",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-enger-httpbis-http4-wiqc-02",
+      "name": "draft-enger-httpbis-http4-wiqc-02",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-seddon-httpbis-subsecond-freshness",
+      "name": "draft-seddon-httpbis-subsecond-freshness",
+      "type": "draft",
+      "status": "discovered"
+    },
+    {
+      "id": "draft-seddon-httpbis-subsecond-freshness-00",
+      "name": "draft-seddon-httpbis-subsecond-freshness-00",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -817,5 +835,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-12-20"
+  "last_checked": "2026-12-21"
 }
