@@ -682,6 +682,12 @@
       "name": "draft-seddon-httpbis-subsecond-freshness-00",
       "type": "draft",
       "status": "discovered"
+    },
+    {
+      "id": "draft-seddon-httpbis-subsecond-freshness-01",
+      "name": "draft-seddon-httpbis-subsecond-freshness-01",
+      "type": "draft",
+      "status": "discovered"
     }
   ],
   "ecosystem_adoption": {
@@ -835,5 +841,5 @@
   "wg_feeds": [
     "https://datatracker.ietf.org/group/httpbis/documents/feed/"
   ],
-  "last_checked": "2026-12-21"
+  "last_checked": "2026-12-22"
 }
